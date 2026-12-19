@@ -95,3 +95,7 @@ tokens.
   prep should also work through real past ACT tests (the free
   "Preparing for the ACT" PDFs on act.org are the right place to
   start).
+
+## License
+
+MIT
